@@ -1,0 +1,20 @@
+<!-- templates/home.html -->
+{% extends "base.html" %}
+
+{% block title %}Главная{% endblock %}
+
+{% block content %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Title</title>
+</head>
+<body>
+    <h2>НОВОСТИ</h2>
+    {% for new in news %}
+        <li>{{ new.title }} - {{ new.text }}</li>
+    {% endfor %}
+</body>
+</html>
+{% endblock %}

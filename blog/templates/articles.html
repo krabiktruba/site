@@ -1,0 +1,22 @@
+<!-- templates/home.html -->
+{% extends "base.html" %}
+
+{% block title %}Главная{% endblock %}
+
+{% block content %}
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Популярные статьи</title>
+    <h1>Популярные статьи</h1>
+<ul>
+ {% for a in articles %}
+   <li>{{ a.title }} — {{ a.views }} просмотров</li>
+ {% endfor %}
+</ul>
+</head>
+<body>
+
+</body>
+</html>
+{% endblock %}

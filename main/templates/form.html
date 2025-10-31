@@ -1,0 +1,23 @@
+<!-- templates/home.html -->
+{% extends "base.html" %}
+
+{% block title %}Главная{% endblock %}
+
+{% block content %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Поддержка</title>
+</head>
+<body>
+    <h2>ПОДДЕРЖКА</h2>
+     <form method="POST">
+       {% csrf_token %}
+       <input type="text" name="name" placeholder="Ваше имя"><br><br>
+       <textarea name="message" placeholder="Ваше сообщение"></textarea><br><br>
+       <button type="submit">Отправить</button>
+         <p>{{ result }}<p>
+</body>
+</html>
+{% endblock %}

@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+
+{% block title %}Главная{% endblock %}
+
+{% block content %}
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+   <meta charset="UTF-8">
+   <title>{{ title }}</title>
+</head>
+<body>
+   <h1>{{ title }}</h1>
+   <p>Всего пользователей: {{ count }}</p>
+
+   <ul>
+       {% for user in users %}
+           <li>{{ user }}</li>
+       {% endfor %}
+   </ul>
+
+   {% if count > 3 %}
+       <p>Большая группа!</p>
+   {% else %}
+       <p>Небольшая группа.</p>
+   {% endif %}
+</body>
+</html>
+{% endblock %}

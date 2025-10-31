@@ -1,0 +1,21 @@
+<!-- templates/home.html -->
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}Главная{% endblock %}
+
+{% block content %}
+<!DOCTYPE html>
+<html>
+<head>
+   <title>{{ page_title }}</title>
+   <link rel="stylesheet" href="{% static 'myapp/style.css' %}">
+</head>
+<body>
+   <h1>{{ page_title }}</h1>
+
+   {% for user in articles %}
+        <p>Студент: {{ user.name }}, {{ user.age }} лет, группа {{ user.group }} </p>
+    {% endfor %}
+   <p>Всего студентов: {{ articles|length }}</p>
+{% endblock %}

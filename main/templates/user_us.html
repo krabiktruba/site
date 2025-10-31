@@ -1,0 +1,18 @@
+<!-- templates/home.html -->
+{% extends "base.html" %}
+
+{% block title %}Главная{% endblock %}
+
+{% block content %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Юзернейм</title>
+</head>
+<body>
+    <h2>ИНФОРМАЦИЯ</h2>
+    <p>Информация о пользователе с username - {{ username }}</p>
+</body>
+</html>
+{% endblock %}
