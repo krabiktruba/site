@@ -1,0 +1,31 @@
+<!-- templates/home.html -->
+{% extends "base.html" %}
+
+{% block title %}Главная{% endblock %}
+
+{% block content %}
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Популярные книги</title>
+    <h1>Популярные книги</h1>
+<ul>
+    <h2>Книги дороже 2000:</h2>
+ {% for a in books_price %}
+   <li>{{ a.title }}, {{ a.price }}</li>
+ {% endfor %}
+    <h2>Книги позже 2010:</h2>
+ {% for b in books_year %}
+   <li>{{ b.title }}, {{ b.year }}</li>
+ {% endfor %}
+    <h2>Книги автора "Толстой":</h2>
+ {% for c in books_author %}
+   <li>{{ c.title }}, {{ c.year }}</li>
+ {% endfor %}
+</ul>
+</head>
+<body>
+
+</body>
+</html>
+{% endblock %}

@@ -40,7 +40,7 @@ def articles_view(request):
    {"name": "Мансур", "age": 20, "group": "IT-23A"},
    {"name": "Алихан", "age": 18, "group": "IT-23B"},
 ]}
-    return render(request, "articles.html", articles)
+    return render(request, "articlesm.html", articles)
 
 def main(request):
     return render(request, "main.html")

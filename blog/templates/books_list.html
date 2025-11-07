@@ -1,0 +1,13 @@
+<!-- templates/home.html -->
+{% extends "base.html" %}
+
+{% block title %}Главная{% endblock %}
+
+{% block content %}
+<h1>Список книг</h1>
+<a href="{% url 'add_book' %}">Добавить книгу</a>
+<ul>
+ {% for b in books %}
+   <li>{{ b.title }} — {{ b.author }} ({{ b.year }}) — {{ b.price }}₸</li>
+ {% endfor %}
+</ul>

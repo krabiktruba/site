@@ -1,6 +1,6 @@
 body {
    font-family: Arial, sans-serif;
-   background-color: #ff71cd;
+   background-color: #404040;
    color: #333;
    text-align: center;
 }
@@ -8,8 +8,22 @@ h1 {
    color: #ffffff;
 }
 p {
-    color: #ffffff
+    color: #ffffff;
     }
 h2 {
+color: #ffffff;
+}
+li {
 color: #ffffff
+}
+a {
+  color: white; /* обычный цвет ссылки */
+}
+
+a:hover {
+  color: #c0c0c0; /* когда навёл мышкой */
+}
+
+a:visited {
+  color: white; /* после перехода */
 }
